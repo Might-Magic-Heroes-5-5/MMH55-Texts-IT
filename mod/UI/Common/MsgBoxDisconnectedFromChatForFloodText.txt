@@ -1,0 +1,1 @@
+﻿La connessione alla chat di H5 Lobby è stata interrotta per invio eccessivo di messaggi. Per poter scrivere di nuovo nella finestra della chat, devi riconnetterti a H5 Lobby. Vuoi farlo ora?
