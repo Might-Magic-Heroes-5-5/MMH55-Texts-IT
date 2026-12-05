@@ -1,0 +1,1 @@
+﻿La connessione al server H5 Lobby è stata interrotta. Se stavi giocando sul Canale Classificato, le statistiche finali di questa partita non verranno inviate al server. Al termine della partita dovrai ripristinare la connessione al server H5 Lobby.

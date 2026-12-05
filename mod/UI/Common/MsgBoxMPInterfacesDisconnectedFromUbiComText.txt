@@ -1,0 +1,1 @@
+﻿La connessione al server H5 Lobby è stata interrotta. Ripristina la connessione a H5 Lobby.

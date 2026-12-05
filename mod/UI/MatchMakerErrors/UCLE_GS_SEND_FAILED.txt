@@ -1,0 +1,1 @@
+﻿Operazione non riuscita. Impossibile contattare il servizio <value=ServiceName> di H5 Lobby. Controlla la connessione a Internet. Codice errore <value=ErrorCode>

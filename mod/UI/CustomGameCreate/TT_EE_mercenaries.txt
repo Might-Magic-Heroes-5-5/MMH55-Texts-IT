@@ -1,9 +1,9 @@
-﻿Ti consente di regolare la frequenza con cui gli eroi neutrali supportano l'esercito neutrale. Gli eroi neutrali avranno lo stesso livello dell'eroe. Non consigliato per mappe MMH5.5, poiché la resistenza neutrale è già aumentata.
-
-Facile: disattivato
-
-Normale: ~25% dell'esercito
-
-Dura: ~50% dell'esercito
-
-Eroica: ~90% dell'esercito
+﻿Gli eroi neutrali supportano i gruppi di creature neutrali in combattimento lanciando vari incantesimi di potenziamento/indebolimento.
+<br><left>
+<color=white>Normale<color_default>: Disabilitato
+<color=white>Difficile<color_default>: 33% di probabilità per battaglia
+<color=white>Eroico<color_default>: 50% di probabilità per battaglia
+<color=white>Impossibile<color_default>: Ogni battaglia
+<br><center>
+L'eroe ha lo stesso livello dell'eroe attaccante e apprende 5 incantesimi casuali.
+I Barbari apprendono invece i gridi di guerra: Grido di Battaglia, Voce del sangue e Assalto.

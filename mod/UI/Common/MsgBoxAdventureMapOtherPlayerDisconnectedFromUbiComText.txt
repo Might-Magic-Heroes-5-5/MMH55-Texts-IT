@@ -1,0 +1,1 @@
+﻿<push><value=PlayerName><pop> si è disconnesso da H5 Lobby. Se stavi giocando sul Canale Classificato, le statistiche finali di questa partita non verranno inviate al server.

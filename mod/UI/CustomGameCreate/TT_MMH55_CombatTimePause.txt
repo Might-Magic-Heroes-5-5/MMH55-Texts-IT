@@ -1,0 +1,1 @@
+﻿<body>Mette in pausa il timer di turno del giocatore mentre è in combattimento.

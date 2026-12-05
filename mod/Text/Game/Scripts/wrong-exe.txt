@@ -1,0 +1,14 @@
+﻿Salve!
+
+Sembra che il gioco sia stato avviato utilizzando il file .exe errato.
+Questo causerà problemi durante la partita, pertanto il gioco verrà ora chiuso.
+Utilizza gli eseguibili forniti dalla mod:
+- MMH55_64.exe - per partite a giocatore singolo e multigiocatore
+- MMH55_Utility_64.exe - per partite multigiocatore in LAN con giocatori IA
+
+Se desideri registrare le ore su GOG/Steam, consulta la guida all'installazione:
+www.moddb.com/mods/might-magic-heroes-55/
+tutorials/mmh55-installation-upgrade
+
+Cordiali saluti,
+Il team di MMH55
